@@ -1,0 +1,21 @@
+{
+  "name": "api",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@saas/api": "workspace:*",
+    "@trpc/server": "^10.45.1",
+    "fastify": "^4.26.1",
+    "fastify-plugin": "^4.5.1",
+    "@fastify/cors": "^8.5.0"
+  },
+  "devDependencies": {
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.2",
+    "@types/node": "^20.11.24"
+  }
+}
