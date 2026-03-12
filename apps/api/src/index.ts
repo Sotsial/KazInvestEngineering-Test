@@ -1,3 +1,4 @@
+import "dotenv/config";
 import fastify from "fastify";
 import cors from "@fastify/cors";
 import { fastifyRequestHandler } from "@trpc/server/adapters/fastify";
@@ -10,10 +11,6 @@ const server = fastify({
 
 server.register(cors, {
   origin: true,
-});
-
-server.get("/", async () => {
-  return { hello: "SaaS API" };
 });
 
 server.all("/trpc/*", async (req, res) => {
